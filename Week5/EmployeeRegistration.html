@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Information</title>
+</head>
+
+<body>
+
+    <div class="personal-info">
+    
+    	<h1>Employee Registration</h1>
+        
+        <p>Please complete the form to register a new employee.</p>
+
+        <h4>Personal Information</h4>
+
+        <form>
+
+            <!-- First Name -->
+            <label for="firstName">First Name:</label>
+            <input type="text" id="firstName"
+                   name="firstName" placeholder="Enter first name"
+                   required><br><br>
+
+            <!-- Last Name -->
+            <label for="lastName">Last Name:</label>
+            <input type="text" id="lastName"
+                   name="lastName" placeholder="Enter last name"
+                   required><br><br>
+
+            <!-- Date of Birth -->
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob"
+                   name="dob" required><br><br>
+
+            <!-- Gender -->
+            <label>Gender:</label>
+
+            <div class="gender-options">
+                <label>
+                    <input type="radio" name="gender" value="Male">
+                    Male
+                </label>
+
+                <label>
+                    <input type="radio" name="gender" value="Female">
+                    Female
+                </label>
+
+                <label>
+                    <input type="radio" name="gender" value="Other">
+                    Other
+                </label>
+            </div><br>
+            
+        <h4>Contact Information</h4>
+            
+            <label for="email">Email Address:</label><br>
+            <input type="email" id="email" name="email"
+                   placeholder="Enter your email" required>
+            <br><br>
+
+            <label for="mobile">Mobile Number:</label><br>
+            <input type="tel" id="mobile" name="mobile"
+                   placeholder="Enter your mobile number">
+            <br><br>
+
+            <label for="address">Address:</label><br>
+            <input type="text" id="address" name="address"
+                   placeholder="Enter your street address">
+            <br><br>
+
+            <label for="city">City:</label><br>
+            <input type="text" id="city" name="city"
+                   placeholder="Enter your city">
+            <br><br>
+
+            <label for="postalCode">Postal Code:</label><br>
+            <input type="text" id="postalCode" name="postalCode"
+                   placeholder="Enter your postal code">
+            <br><br>
+            
+        <h4>Employment Information</h4>
+            
+            <!-- Employee ID -->
+            <label for="employeeId">Employee ID:</label><br>
+            <input type="text" id="employeeId"
+                   name="employeeId"
+                   placeholder="Enter Employee ID"
+                   required>
+            <br><br>
+
+            <!-- Department Dropdown -->
+            <label for="department">Department:</label><br>
+            <select id="department" name="department" required>
+                <option value="">Select Department</option>
+                <option value="hr">Human Resources</option>
+                <option value="it">Information Technology</option>
+                <option value="finance">Finance</option>
+                <option value="marketing">Marketing</option>
+                <option value="sales">Sales</option>
+                <option value="operations">Operations</option>
+            </select>
+            <br><br>
+
+            <!-- Designation -->
+            <label for="designation">Designation:</label><br>
+            <input type="text" id="designation"
+                   name="designation"
+                   placeholder="Enter Designation"
+                   required>
+            <br><br>
+
+            <!-- Date of Joining -->
+            <label for="joiningDate">Date of Joining:</label><br>
+            <input type="date" id="joiningDate"
+                   name="joiningDate"
+                   required>
+            <br><br>
+
+            <!-- Annual Salary -->
+            <label for="salary">Annual Salary ($):</label><br>
+            <input type="number" id="salary"
+                   name="salary"
+                   placeholder="Enter Annual Salary"
+                   min="0"
+                   step="0.01"
+                   required>
+            <br><br>
+
+            <!-- Employment Type Dropdown -->
+            <label for="employmentType">Employment Type:</label><br>
+            <select id="employmentType"
+                    name="employmentType"
+                    required>
+                <option value="">Select Employment Type</option>
+                <option value="full-time">Full-Time</option>
+                <option value="part-time">Part-Time</option>
+                <option value="contract">Contract</option>
+                <option value="temporary">Temporary</option>
+                <option value="internship">Internship</option>
+            </select>
+            <br><br>
+            
+        <h4>Additional Details</h4>
+            
+            <!-- Employee Photo Upload -->
+        <div class="form-group">
+            <label for="photo">Upload Employee Photo:</label><br>
+            <input type="file" id="photo" name="photo"
+                   accept="image/*">
+        </div><br>
+
+        <!-- Preferred ID Card Color -->
+        <div class="form-group">
+            <label for="idColor">
+                Preferred ID Card Colour:
+            </label>
+
+            <input type="color" id="idColor"
+                   name="idColor" value="#007bff">
+        </div><br>
+
+        <!-- Years of Experience -->
+        <div class="form-group">
+            <label for="experience">
+                Years of Experience:
+                <span id="experienceValue">5</span> years
+            </label>
+
+            <input type="range" id="experience"
+                   name="experience"
+                   min="0" max="30" value="5"
+                   oninput="document.getElementById(
+                   'experienceValue').textContent = this.value">
+        </div><br>
+
+        <!-- Skills Checkboxes -->
+        <div class="form-group skills">
+            <label>Skills:</label><br><br>
+
+            <label>
+                <input type="checkbox" name="skills"
+                       value="Java">
+                Java
+            </label>
+
+            <label>
+                <input type="checkbox" name="skills"
+                       value="Python">
+                Python
+            </label>
+
+            <label>
+                <input type="checkbox" name="skills"
+                       value="HTML">
+                React
+            </label>
+
+            <label>
+                <input type="checkbox" name="skills"
+                       value="CSS">
+                SQL
+            </label>
+
+            <label>
+                <input type="checkbox" name="skills"
+                       value="JavaScript">
+                Cloud
+            </label>
+        </div><br>
+
+            <!-- Submit Button -->
+            <button type="submit">Register Employee</button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
