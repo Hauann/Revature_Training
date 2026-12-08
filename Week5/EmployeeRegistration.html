@@ -4,14 +4,207 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Personal Information</title>
+
+    <style>
+        /* General Page Styling */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f0f4f8;
+            color: #333;
+            padding: 30px 15px;
+        }
+
+        /* Main Registration Container */
+        .personal-info {
+            max-width: 750px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Main Heading */
+        h1 {
+            text-align: center;
+            color: #17365d;
+            margin-bottom: 12px;
+            font-size: 30px;
+        }
+
+        p {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        /* Section Headings */
+        h4 {
+            color: #1769aa;
+            font-size: 19px;
+            margin-top: 30px;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #dce8f5;
+        }
+
+        /* Labels */
+        label {
+            display: inline-block;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: #444;
+        }
+
+        /* Text Inputs and Dropdowns */
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        input[type="date"],
+        input[type="number"],
+        select {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccd5df;
+            border-radius: 6px;
+            font-size: 14px;
+            background-color: #fff;
+            margin-top: 5px;
+            outline: none;
+            transition: border-color 0.3s, box-shadow 0.3s;
+        }
+
+        /* Input Focus Effect */
+        input:focus,
+        select:focus {
+            border-color: #1769aa;
+            box-shadow: 0 0 5px rgba(23, 105, 170, 0.3);
+        }
+
+        /* Gender Options */
+        .gender-options {
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin-top: 10px;
+        }
+
+        .gender-options label,
+        .skills label {
+            font-weight: normal;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            cursor: pointer;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"] {
+            accent-color: #1769aa;
+            width: 16px;
+            height: 16px;
+        }
+
+        /* Additional Details */
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        input[type="file"] {
+            margin-top: 10px;
+            padding: 10px;
+            width: 100%;
+            border: 1px dashed #aab7c4;
+            border-radius: 6px;
+            background-color: #f8fafc;
+        }
+
+        input[type="color"] {
+            width: 65px;
+            height: 40px;
+            border: none;
+            cursor: pointer;
+            vertical-align: middle;
+            margin-left: 10px;
+        }
+
+        input[type="range"] {
+            width: 100%;
+            margin-top: 15px;
+            accent-color: #1769aa;
+            cursor: pointer;
+        }
+
+        #experienceValue {
+            color: #1769aa;
+            font-weight: bold;
+        }
+
+        /* Skills Checkboxes */
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            align-items: center;
+        }
+
+        .skills > label:first-child {
+            width: 100%;
+            margin-bottom: 0;
+        }
+
+        /* Submit Button */
+        button {
+            width: 100%;
+            padding: 14px;
+            margin-top: 20px;
+            background-color: #1769aa;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        button:hover {
+            background-color: #104d80;
+        }
+
+        /* Mobile Responsive Styling */
+        @media screen and (max-width: 600px) {
+            .personal-info {
+                padding: 22px;
+            }
+
+            h1 {
+                font-size: 24px;
+            }
+
+            .gender-options {
+                gap: 15px;
+            }
+
+            .skills {
+                gap: 12px;
+            }
+        }
+    </style>
 </head>
 
 <body>
 
     <div class="personal-info">
-    
-    	<h1>Employee Registration</h1>
-        
+
+        <h1>Employee Registration</h1>
+
         <p>Please complete the form to register a new employee.</p>
 
         <h4>Personal Information</h4>
@@ -54,9 +247,9 @@
                     Other
                 </label>
             </div><br>
-            
-        <h4>Contact Information</h4>
-            
+
+            <h4>Contact Information</h4>
+
             <label for="email">Email Address:</label><br>
             <input type="email" id="email" name="email"
                    placeholder="Enter your email" required>
@@ -81,9 +274,9 @@
             <input type="text" id="postalCode" name="postalCode"
                    placeholder="Enter your postal code">
             <br><br>
-            
-        <h4>Employment Information</h4>
-            
+
+            <h4>Employment Information</h4>
+
             <!-- Employee ID -->
             <label for="employeeId">Employee ID:</label><br>
             <input type="text" id="employeeId"
@@ -143,74 +336,74 @@
                 <option value="internship">Internship</option>
             </select>
             <br><br>
-            
-        <h4>Additional Details</h4>
-            
+
+            <h4>Additional Details</h4>
+
             <!-- Employee Photo Upload -->
-        <div class="form-group">
-            <label for="photo">Upload Employee Photo:</label><br>
-            <input type="file" id="photo" name="photo"
-                   accept="image/*">
-        </div><br>
+            <div class="form-group">
+                <label for="photo">Upload Employee Photo:</label><br>
+                <input type="file" id="photo" name="photo"
+                       accept="image/*">
+            </div>
 
-        <!-- Preferred ID Card Color -->
-        <div class="form-group">
-            <label for="idColor">
-                Preferred ID Card Colour:
-            </label>
+            <!-- Preferred ID Card Color -->
+            <div class="form-group">
+                <label for="idColor">
+                    Preferred ID Card Colour:
+                </label>
 
-            <input type="color" id="idColor"
-                   name="idColor" value="#007bff">
-        </div><br>
+                <input type="color" id="idColor"
+                       name="idColor" value="#007bff">
+            </div>
 
-        <!-- Years of Experience -->
-        <div class="form-group">
-            <label for="experience">
-                Years of Experience:
-                <span id="experienceValue">5</span> years
-            </label>
+            <!-- Years of Experience -->
+            <div class="form-group">
+                <label for="experience">
+                    Years of Experience:
+                    <span id="experienceValue">5</span> years
+                </label>
 
-            <input type="range" id="experience"
-                   name="experience"
-                   min="0" max="30" value="5"
-                   oninput="document.getElementById(
-                   'experienceValue').textContent = this.value">
-        </div><br>
+                <input type="range" id="experience"
+                       name="experience"
+                       min="0" max="30" value="5"
+                       oninput="document.getElementById(
+                       'experienceValue').textContent = this.value">
+            </div>
 
-        <!-- Skills Checkboxes -->
-        <div class="form-group skills">
-            <label>Skills:</label><br><br>
+            <!-- Skills Checkboxes -->
+            <div class="form-group skills">
+                <label>Skills:</label>
 
-            <label>
-                <input type="checkbox" name="skills"
-                       value="Java">
-                Java
-            </label>
+                <label>
+                    <input type="checkbox" name="skills"
+                           value="Java">
+                    Java
+                </label>
 
-            <label>
-                <input type="checkbox" name="skills"
-                       value="Python">
-                Python
-            </label>
+                <label>
+                    <input type="checkbox" name="skills"
+                           value="Python">
+                    Python
+                </label>
 
-            <label>
-                <input type="checkbox" name="skills"
-                       value="HTML">
-                React
-            </label>
+                <label>
+                    <input type="checkbox" name="skills"
+                           value="React">
+                    React
+                </label>
 
-            <label>
-                <input type="checkbox" name="skills"
-                       value="CSS">
-                SQL
-            </label>
+                <label>
+                    <input type="checkbox" name="skills"
+                           value="SQL">
+                    SQL
+                </label>
 
-            <label>
-                <input type="checkbox" name="skills"
-                       value="JavaScript">
-                Cloud
-            </label>
-        </div><br>
+                <label>
+                    <input type="checkbox" name="skills"
+                           value="Cloud">
+                    Cloud
+                </label>
+            </div>
 
             <!-- Submit Button -->
             <button type="submit">Register Employee</button>
